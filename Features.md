@@ -1,1 +1,1 @@
-Welcome to the SocialHeroes wiki!
+[API](https://github.com/CristianFerreira/SocialHeroes/wiki/API)
